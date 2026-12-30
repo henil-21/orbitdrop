@@ -30,8 +30,8 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/henil-21/orbit-drop.git](https://github.com/henil-21/orbit-drop.git)
-   cd orbit-drop
+   git clone [https://github.com/henil-21/orbitdrop.git](https://github.com/henil-21/orbitdrop.git)
+   cd orbitdrop
    ```
 
 2. **Create a virtual environment and install dependencies:**
